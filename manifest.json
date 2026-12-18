@@ -1,0 +1,10 @@
+{
+	"id": "weekly-memos-sync",
+	"name": "Weekly Memos Sync",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "Automatically create weekly notes and sync self-hosted Memos with attachment download, image sizing, audio transcription, and link previews.",
+	"author": "Haven",
+	"authorUrl": "https://github.com/Baoyx007",
+	"isDesktopOnly": false
+}
